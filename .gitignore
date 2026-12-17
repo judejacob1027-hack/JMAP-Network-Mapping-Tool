@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+reports/
+*.xml
+*.gnmap
+*.nmap
+.env
+*.log
